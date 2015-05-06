@@ -1,3 +1,5 @@
+Relevant article from the Stanford NLP mailing list: [PCFG training data](https://mailman.stanford.edu/pipermail/java-nlp-user/2014-October/006448.html).
+
 ### Obtain the necessary data
 - [Original QuestionBank](http://www.computing.dcu.ie/~jjudge/qtreebank/)
 - [QuestionBank corpus improvements done at Stanford]
