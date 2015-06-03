@@ -6,4 +6,3 @@ package.json config and test
 - [x] finish lib/references/github#isValid() implementation
 - [ ] add Intervals reference
 - [ ] add Bitbucket reference
-- [ ] validate user identity (name and email)
