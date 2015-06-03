@@ -5,4 +5,5 @@ instead of `test/*.js test/references/*`
 package.json config and test
 - [ ] finish lib/references/github#isValid() implementation
 - [ ] add Intervals reference
+- [ ] add Bitbucket reference
 - [ ] validate user identity (name and email)
