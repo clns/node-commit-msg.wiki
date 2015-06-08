@@ -1,1 +1,2 @@
-- [ ] allow specifying range limit, eg. `-l 31..120`
+- [x] ~~allow specifying range limit, eg. `-l 31..120`~~ added `-o, --offset` option instead
+- [ ] check if output redirect to file when validating the angular/angular.js repo hogs memory as on Windows
