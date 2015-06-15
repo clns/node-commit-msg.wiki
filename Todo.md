@@ -7,7 +7,8 @@
 #### README
 
 - [ ] remove the `--save-dev` flag from the install command
-- [ ] add Examples section to README and wiki page
+- [ ] add Examples (See it in Action) section to README and wiki page
+- [ ] update to reflect new references
 
 #### Chore
 
