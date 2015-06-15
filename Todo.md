@@ -1,2 +1,14 @@
-- [x] ~~allow specifying range limit, eg. `-l 31..120`~~ added `-o, --offset` option instead
-- [ ] check if redirecting the output to file when validating the angular/angular.js repo hogs memory as on Windows
+#### References
+
+- [ ] add support for GitHub Enterprise (just allow specifying an url?)
+- [ ] add support for [Bitbucket](https://confluence.atlassian.com/display/BITBUCKET/Mark+up+comments,+issues,+and+commit+messages)
+- [ ] add support for [GitLab]() (not sure where the specs are for this)
+
+#### README
+
+- [ ] remove the `--save-dev` flag from the install command
+- [ ] add Examples section to README and wiki page
+
+#### Chore
+
+- [ ] update .npmignore
