@@ -6,10 +6,4 @@
 
 #### README
 
-- [ ] remove the `--save-dev` flag from the install command
-- [ ] add Examples (See it in Action) section to README and wiki page
 - [ ] update to reflect new references
-
-#### Chore
-
-- [ ] update .npmignore
